@@ -29,17 +29,17 @@ Excel-based guest house management system with professional check-in/check-out s
 ## 📸 System Screenshots
 
 ### Professional Check-In/Check-Out Slip Form
-<img width="1570" height="591" alt="1" src="./screenshots/Fig2_Printable_visitor_check_in_slip_templa.png" />
+<img width="1570" height="591" alt="1" src="https://github.com/user-attachments/assets/25b11f0d-06af-43b0-9c77-0eaa0ccc0b89" />
 
 *Professional printable slip with complete guest details, organization name, contact information, check-in/out dates & times, approval status, and signature fields.*
 
 ### Organization Approval Validation Sheet
-<img width="1224" height="619" alt="3" src="./screenshots/Fig1_Pre_approved_organizations_list_showin.png" />
+<img width="1224" height="619" alt="3" src="https://github.com/user-attachments/assets/baa3ac07-4812-4f6d-ae66-3581cb079499" />
 
 *Pre-approved organizations list showing company names, approval status, and approving teams for access control and compliance.*
 
 ### Complete Guest House Register Database
-<img width="1600" height="646" alt="2" src="./screenshots/Fig3_Master_visitor_register_with_digital_l.png" />
+<img width="1600" height="646" alt="2" src="https://github.com/user-attachments/assets/8f743c46-c75a-41f3-9f36-107da03b6359" />
 
 *Comprehensive visitor register with 20+ entries including dates, guest names, contact details, organizations, approval status, and hardcopy hyperlinks.*
 
@@ -262,7 +262,3 @@ MIT License - Free to use and modify
 **⭐ If this helps your hospitality operations, please star this repository!**
 
 **💬 Questions? Open an issue and I'll help!**
-
-<img width="1224" height="619" alt="Fig1_Pre_approved_organizations_list_showin" src="https://github.com/user-attachments/assets/baa3ac07-4812-4f6d-ae66-3581cb079499" />
-<img width="1600" height="646" alt="Fig3_Master_visitor_register_with_digital_l" src="https://github.com/user-attachments/assets/8f743c46-c75a-41f3-9f36-107da03b6359" />
-<img width="1570" height="591" alt="Fig2_Printable_visitor_check_in_slip_templa" src="https://github.com/user-attachments/assets/25b11f0d-06af-43b0-9c77-0eaa0ccc0b89" />
